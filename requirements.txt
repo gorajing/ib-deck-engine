@@ -1,0 +1,5 @@
+# Core dependencies for the IB Deck Engine
+python-pptx>=1.0.0          # PPTX generation
+xlsxwriter>=3.2.0           # Excel file generation (preferred over openpyxl)
+openpyxl>=3.1.0             # Reading existing Excel files
+edgartools[ai]>=4.0.0       # SEC EDGAR data extraction (for case study scripts)

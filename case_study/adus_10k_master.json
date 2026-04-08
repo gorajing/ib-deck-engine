@@ -1,0 +1,525 @@
+{
+  "metadata": {
+    "company": "Addus HomeCare Corp",
+    "ticker": "ADUS",
+    "cik": "1468328",
+    "sic": "8082",
+    "filing_date": "2026-02-24",
+    "filing_form": "10-K",
+    "accession_number": "0001437749-26-005352",
+    "fiscal_year_end": "2025-12-31",
+    "extraction_date": "2026-04-06",
+    "source": "SEC EDGAR via EdgarTools Python library (direct CLI extraction)",
+    "units": "$000s",
+    "shares_units": "000s",
+    "amendment_note": "10-K/A filed 2026-03-12 (accession 0001437749-26-007982) amends Item 15 only; financials sourced from original 10-K"
+  },
+
+  "income_statement": {
+    "FY2023A": {
+      "total_revenue": 1058651,
+      "cost_of_revenue": 718775,
+      "gross_profit": 339876,
+      "general_and_administrative": 234794,
+      "depreciation_and_amortization": 14126,
+      "total_operating_expenses": 248920,
+      "operating_income": 90956,
+      "interest_expense": 11106,
+      "interest_income": 1476,
+      "net_interest_expense": -9630,
+      "pretax_income": 81326,
+      "income_tax_expense": 18810,
+      "net_income": 62516,
+      "ebitda": 105082,
+      "ebitda_calc": "= operating_income (90,956) + D&A (14,126)",
+      "eps_basic": 3.91,
+      "eps_diluted": 3.83,
+      "basic_shares": 15996,
+      "diluted_shares": 16311,
+      "margins": {
+        "gross_margin": 0.3211,
+        "ebitda_margin": 0.0993,
+        "operating_margin": 0.0859,
+        "net_margin": 0.0591,
+        "gross_margin_calc": "= 339,876 / 1,058,651",
+        "ebitda_margin_calc": "= 105,082 / 1,058,651",
+        "operating_margin_calc": "= 90,956 / 1,058,651",
+        "net_margin_calc": "= 62,516 / 1,058,651"
+      },
+      "revenue_growth": 0.1130,
+      "revenue_growth_calc": "= (1,058,651 - 951,120) / 951,120"
+    },
+    "FY2024A": {
+      "total_revenue": 1154599,
+      "cost_of_revenue": 779578,
+      "gross_profit": 375021,
+      "general_and_administrative": 258800,
+      "depreciation_and_amortization": 13530,
+      "total_operating_expenses": 272330,
+      "operating_income": 102691,
+      "interest_expense_debt": 7732,
+      "interest_income": 4394,
+      "net_interest_expense": -3338,
+      "pretax_income": 99353,
+      "income_tax_expense": 25755,
+      "net_income": 73598,
+      "ebitda": 116221,
+      "ebitda_calc": "= operating_income (102,691) + D&A (13,530)",
+      "eps_basic": 4.33,
+      "eps_diluted": 4.23,
+      "basic_shares": 17006,
+      "diluted_shares": 17380,
+      "margins": {
+        "gross_margin": 0.3249,
+        "ebitda_margin": 0.1007,
+        "operating_margin": 0.0890,
+        "net_margin": 0.0638,
+        "gross_margin_calc": "= 375,021 / 1,154,599",
+        "ebitda_margin_calc": "= 116,221 / 1,154,599",
+        "operating_margin_calc": "= 102,691 / 1,154,599",
+        "net_margin_calc": "= 73,598 / 1,154,599"
+      },
+      "revenue_growth": 0.0906,
+      "revenue_growth_calc": "= (1,154,599 - 1,058,651) / 1,058,651"
+    },
+    "FY2025A": {
+      "total_revenue": 1422530,
+      "cost_of_revenue": 960656,
+      "gross_profit": 461874,
+      "general_and_administrative": 306847,
+      "depreciation_and_amortization": 16412,
+      "total_operating_expenses": 323259,
+      "operating_income": 138615,
+      "interest_expense_debt": 13612,
+      "interest_income": 2442,
+      "net_interest_expense": -11170,
+      "pretax_income": 127445,
+      "income_tax_expense": 31535,
+      "net_income": 95910,
+      "ebitda": 155027,
+      "ebitda_calc": "= operating_income (138,615) + D&A (16,412)",
+      "eps_basic": 5.31,
+      "eps_diluted": 5.22,
+      "basic_shares": 18053,
+      "diluted_shares": 18391,
+      "margins": {
+        "gross_margin": 0.3247,
+        "ebitda_margin": 0.1090,
+        "operating_margin": 0.0974,
+        "net_margin": 0.0674,
+        "gross_margin_calc": "= 461,874 / 1,422,530",
+        "ebitda_margin_calc": "= 155,027 / 1,422,530",
+        "operating_margin_calc": "= 138,615 / 1,422,530",
+        "net_margin_calc": "= 95,910 / 1,422,530"
+      },
+      "revenue_growth": 0.2321,
+      "revenue_growth_calc": "= (1,422,530 - 1,154,599) / 1,154,599"
+    },
+    "da_detail": {
+      "FY2025A": {
+        "depreciation": 7800,
+        "amortization_intangibles": 8400,
+        "total_da_per_is": 16412,
+        "note": "Depreciation and amortization of intangibles sum to $16,200K; $212K difference is other amortization"
+      },
+      "FY2024A": {
+        "depreciation": 6600,
+        "amortization_intangibles": 6700,
+        "total_da_per_is": 13530,
+        "note": "Components sum to $13,300K; $230K difference is other amortization"
+      },
+      "FY2023A": {
+        "depreciation": 6900,
+        "amortization_intangibles": 7100,
+        "total_da_per_is": 14126,
+        "note": "Components sum to $14,000K; $126K difference is other amortization"
+      }
+    },
+    "verification": {
+      "gross_profit_check": "Revenue - COGS = Gross Profit: 1,422,530 - 960,656 = 461,874 ✓",
+      "opex_check": "G&A + D&A = Total OpEx: 306,847 + 16,412 = 323,259 ✓",
+      "operating_income_check": "Gross Profit - Total OpEx = OpInc: 461,874 - 323,259 = 138,615 ✓",
+      "pretax_check": "OpInc + Net Interest = Pretax: 138,615 + (-11,170) = 127,445 ✓",
+      "net_income_check": "Pretax - Tax = NI: 127,445 - 31,535 = 95,910 ✓"
+    }
+  },
+
+  "balance_sheet": {
+    "FY2023A": {
+      "cash_and_equivalents": 64791,
+      "accounts_receivable": 115499,
+      "prepaid_and_other_current": 19714,
+      "total_current_assets": 200004,
+      "property_plant_equipment_net": 24011,
+      "goodwill": 662995,
+      "intangible_assets_net": 91983,
+      "operating_lease_rou_assets": 45433,
+      "total_assets": 1024426,
+      "accounts_payable": 26183,
+      "accrued_expenses": 33236,
+      "operating_lease_liabilities_current": 11339,
+      "total_current_liabilities": 145117,
+      "long_term_debt_net": 124132,
+      "operating_lease_liabilities_noncurrent": 39711,
+      "deferred_tax_liabilities": 8529,
+      "other_lt_liabilities": 8772,
+      "total_liabilities": 317732,
+      "common_stock": 16,
+      "additional_paid_in_capital": 403846,
+      "retained_earnings": 302832,
+      "total_stockholders_equity": 706694,
+      "total_liabilities_and_equity": 1024426,
+      "balance_check": "1,024,426 = 317,732 + 706,694 ✓"
+    },
+    "FY2024A": {
+      "cash_and_equivalents": 98911,
+      "accounts_receivable": 122880,
+      "prepaid_and_other_current": 38591,
+      "total_current_assets": 260382,
+      "property_plant_equipment_net": 24703,
+      "goodwill": 970558,
+      "intangible_assets_net": 109643,
+      "operating_lease_rou_assets": 47348,
+      "total_assets": 1412634,
+      "accounts_payable": 27176,
+      "accrued_expenses": 28959,
+      "accrued_payroll": 62053,
+      "operating_lease_liabilities_current": 12800,
+      "government_stimulus_advances": 11239,
+      "accrued_workers_comp": 13644,
+      "total_current_liabilities": 155871,
+      "long_term_debt_net": 218443,
+      "operating_lease_liabilities_noncurrent": 41883,
+      "deferred_tax_liabilities": 25820,
+      "other_lt_liabilities": 125,
+      "total_liabilities": 442142,
+      "common_stock": 18,
+      "additional_paid_in_capital": 594044,
+      "retained_earnings": 376430,
+      "total_stockholders_equity": 970492,
+      "total_liabilities_and_equity": 1412634,
+      "balance_check": "1,412,634 = 442,142 + 970,492 ✓"
+    },
+    "FY2025A": {
+      "cash_and_equivalents": 81617,
+      "accounts_receivable": 151695,
+      "prepaid_and_other_current": 36179,
+      "total_current_assets": 269491,
+      "property_plant_equipment_net": 24998,
+      "goodwill": 996696,
+      "intangible_assets_net": 102410,
+      "operating_lease_rou_assets": 43713,
+      "total_other_assets": 1142819,
+      "total_assets": 1437308,
+      "accounts_payable": 16832,
+      "accrued_expenses": 28191,
+      "accrued_payroll": 65941,
+      "operating_lease_liabilities_current": 13144,
+      "government_stimulus_advances": 11699,
+      "accrued_workers_comp": 13680,
+      "total_current_liabilities": 149487,
+      "long_term_debt_net": 120959,
+      "operating_lease_liabilities_noncurrent": 37259,
+      "deferred_tax_liabilities": 44065,
+      "other_lt_liabilities": 235,
+      "total_liabilities": 352005,
+      "common_stock": 18,
+      "additional_paid_in_capital": 612945,
+      "retained_earnings": 472340,
+      "total_stockholders_equity": 1085303,
+      "total_liabilities_and_equity": 1437308,
+      "balance_check": "1,437,308 = 352,005 + 1,085,303 ✓"
+    }
+  },
+
+  "cash_flow": {
+    "FY2023A": {
+      "operating": {
+        "net_income": 62516,
+        "depreciation_and_amortization": 14126,
+        "deferred_income_taxes": 2819,
+        "stock_based_compensation": 10319,
+        "amortization_debt_issuance_costs": 860,
+        "other_adjustments": 731,
+        "impairment_operating_lease": 13,
+        "gain_loss_lease_termination": -23,
+        "change_accounts_receivable": 15666,
+        "change_prepaid_other": -3113,
+        "change_government_stimulus": -7577,
+        "change_accounts_payable": 2025,
+        "change_accrued_payroll": 9176,
+        "change_accrued_expenses_other": 4709,
+        "net_cash_from_operations": 112247
+      },
+      "investing": {
+        "acquisitions_net_of_cash": -109797,
+        "capital_expenditures": -9454,
+        "proceeds_asset_disposal": 15,
+        "net_cash_from_investing": -119236
+      },
+      "financing": {
+        "proceeds_revolver": 110000,
+        "payments_revolver": -118500,
+        "proceeds_stock_options": 319,
+        "net_cash_from_financing": -8181
+      },
+      "net_change_in_cash": -15170,
+      "beginning_cash": 79961,
+      "ending_cash": 64791,
+      "cash_tie_check": "79,961 + (-15,170) = 64,791 = BS cash 64,791 ✓",
+      "supplemental": {
+        "cash_paid_interest": 10254,
+        "cash_paid_taxes": 14985
+      }
+    },
+    "FY2024A": {
+      "operating": {
+        "net_income": 73598,
+        "depreciation_and_amortization": 13530,
+        "deferred_income_taxes": 13192,
+        "stock_based_compensation": 11165,
+        "amortization_debt_issuance_costs": 1050,
+        "other_adjustments": 1121,
+        "gain_disposal_assets": -13,
+        "impairment_operating_lease": 4968,
+        "gain_loss_lease_termination": 42,
+        "gain_divestiture": -3725,
+        "change_accounts_receivable": 22137,
+        "change_prepaid_other": -19065,
+        "change_government_stimulus": 5474,
+        "change_accounts_payable": -1909,
+        "change_accrued_payroll": -146,
+        "change_accrued_expenses_other": -4985,
+        "net_cash_from_operations": 116434
+      },
+      "investing": {
+        "acquisitions_net_of_cash": -353946,
+        "capital_expenditures": -6050,
+        "proceeds_asset_disposal": 29,
+        "proceeds_divestiture": 5357,
+        "net_cash_from_investing": -354610
+      },
+      "financing": {
+        "proceeds_revolver": 233000,
+        "payments_revolver": -136353,
+        "proceeds_public_offering": 175600,
+        "payments_debt_issuance_costs": -3386,
+        "proceeds_stock_options": 3435,
+        "net_cash_from_financing": 272296
+      },
+      "net_change_in_cash": 34120,
+      "beginning_cash": 64791,
+      "ending_cash": 98911,
+      "cash_tie_check": "64,791 + 34,120 = 98,911 = BS cash 98,911 ✓",
+      "supplemental": {
+        "cash_paid_interest": 6520,
+        "cash_paid_taxes": 26251
+      }
+    },
+    "FY2025A": {
+      "operating": {
+        "net_income": 95910,
+        "depreciation_and_amortization": 16412,
+        "deferred_income_taxes": 17867,
+        "stock_based_compensation": 16424,
+        "amortization_debt_issuance_costs": 1294,
+        "other_adjustments": 1563,
+        "gain_disposal_assets": -2,
+        "gain_loss_lease_termination": 21,
+        "change_accounts_receivable": -26650,
+        "change_prepaid_other": -1753,
+        "change_government_stimulus": 460,
+        "change_accounts_payable": -12656,
+        "change_accrued_payroll": 3250,
+        "change_accrued_expenses_other": -633,
+        "net_cash_from_operations": 111507
+      },
+      "investing": {
+        "acquisitions_net_of_cash": -31581,
+        "capital_expenditures": -7719,
+        "proceeds_asset_disposal": 15,
+        "proceeds_prior_acquisition": 2937,
+        "proceeds_divestiture": 3848,
+        "net_cash_from_investing": -32500
+      },
+      "financing": {
+        "proceeds_revolver": 11335,
+        "payments_revolver": -110000,
+        "payments_debt_issuance_costs": -113,
+        "proceeds_stock_options": 2477,
+        "net_cash_from_financing": -96301
+      },
+      "net_change_in_cash": -17294,
+      "beginning_cash": 98911,
+      "ending_cash": 81617,
+      "cash_tie_check": "98,911 + (-17,294) = 81,617 = BS cash 81,617 ✓",
+      "supplemental": {
+        "cash_paid_interest": 12461,
+        "cash_paid_taxes": 12620
+      }
+    }
+  },
+
+  "share_count": {
+    "FY2023A": {
+      "basic_shares": 15996,
+      "diluted_shares": 16311
+    },
+    "FY2024A": {
+      "basic_shares": 17006,
+      "diluted_shares": 17380
+    },
+    "FY2025A": {
+      "basic_shares": 18053,
+      "diluted_shares": 18391,
+      "shares_issued_outstanding": 18518
+    },
+    "source_note": "Weighted average shares from 10-K EPS calculation. Shares outstanding (18,518K) from BS equity footnote. FY2024 saw a public offering adding ~175.6K shares worth $175.6M. Detail on option tranches NOT available in 10-K; DEF 14A required for Treasury Stock Method breakdown. Do NOT fabricate option tranches."
+  },
+
+  "key_assumptions": {
+    "effective_tax_rate_fy2025": 0.2475,
+    "effective_tax_rate_calc": "= 31,535 / 127,445",
+    "effective_tax_rate_fy2024": 0.2593,
+    "effective_tax_rate_fy2023": 0.2313,
+    "statutory_tax_rate": 0.21,
+    "capex_as_pct_revenue_fy2025": 0.0054,
+    "capex_pct_calc": "= 7,719 / 1,422,530",
+    "capex_as_pct_revenue_fy2024": 0.0052,
+    "da_as_pct_revenue_fy2025": 0.0115,
+    "da_pct_calc": "= 16,412 / 1,422,530",
+    "sbc_as_pct_revenue_fy2025": 0.0115,
+    "sbc_pct_calc": "= 16,424 / 1,422,530",
+    "nwc_fy2025": 38387,
+    "nwc_fy2024": 5600,
+    "nwc_fy2023": -9904,
+    "nwc_calc": "= (Current Assets - Cash) - Current Liabilities",
+    "nwc_as_pct_revenue_fy2025": 0.0270,
+    "nwc_note": "NWC volatile due to acquisition-related working capital timing; 3-year average may be more representative for projections"
+  },
+
+  "debt_detail": {
+    "facility_type": "Amended and Restated Senior Secured Revolving Credit Facility",
+    "agent": "Capital One, National Association",
+    "borrower": "Addus HealthCare, Inc.",
+    "total_revolver_capacity": 650000,
+    "incremental_loan_facility": 150000,
+    "drawn_amount_fy2025": 124335,
+    "unamortized_issuance_costs_fy2025": 3376,
+    "net_debt_per_bs_fy2025": 120959,
+    "drawn_amount_fy2024": 223000,
+    "unamortized_issuance_costs_fy2024": 4557,
+    "net_debt_per_bs_fy2024": 218443,
+    "maturity_date": "2028-07-30",
+    "interest_rate_description": "SOFR + 1.75% to 2.50% (based on senior net leverage ratio) OR Base Rate + 0.75% to 1.50%",
+    "sofr_floor": 0.0,
+    "unused_commitment_fee": "0.20% to 0.35% based on senior net leverage ratio",
+    "max_leverage_ratio": "3.75x Total Net Leverage (4.25x for Material Acquisitions for 4 quarters)",
+    "collateral": "First priority security interest in all current and future tangible and intangible assets",
+    "amendment_history": "Original Oct 2018; 1st Amendment Sep 2019; 2nd Amendment Jul 2021; 3rd Amendment Apr 2023; 4th Amendment Oct 2024 (increased to $650M, extended to Jul 2028)",
+    "source": "10-K Note 9 - Long-Term Debt"
+  },
+
+  "business_description": {
+    "summary": "Addus HomeCare has provided home care services since 1979. As of December 31, 2025, the company provides services in 23 states through approximately 262 offices, serving approximately 107,000 discrete consumers. Consumers are predominantly 'dual eligible' (Medicare and Medicaid). The company drives growth through organic expansion and acquisitions, adding clinical care services across existing markets.",
+    "segments": [
+      {
+        "name": "Personal Care",
+        "description": "Assistance with activities of daily living for elderly and infirm adults; primarily Medicaid-funded",
+        "revenue_FY2023A": 794718,
+        "revenue_FY2024A": 856581,
+        "revenue_FY2025A": 1089215,
+        "pct_of_total_FY2025A": 0.7657,
+        "growth_FY2025A": 0.2717
+      },
+      {
+        "name": "Hospice",
+        "description": "End-of-life palliative care services; primarily Medicare-funded",
+        "revenue_FY2023A": 207155,
+        "revenue_FY2024A": 228191,
+        "revenue_FY2025A": 262542,
+        "pct_of_total_FY2025A": 0.1845,
+        "growth_FY2025A": 0.1506
+      },
+      {
+        "name": "Home Health",
+        "description": "Skilled nursing and therapy services provided in the home; primarily Medicare-funded",
+        "revenue_FY2023A": 56778,
+        "revenue_FY2024A": 69827,
+        "revenue_FY2025A": 70773,
+        "pct_of_total_FY2025A": 0.0498,
+        "growth_FY2025A": 0.0135
+      }
+    ],
+    "geographic_presence": "23 states as of December 31, 2025; all three service levels (personal care, home health, hospice) offered in Ohio, Tennessee, Illinois, and New Mexico",
+    "offices": 262,
+    "consumers_served": 107000,
+    "key_payors": [
+      "Medicaid (via state programs and managed care organizations)",
+      "Medicare (hospice and home health)",
+      "Managed care organizations",
+      "Commercial insurers",
+      "Private individuals"
+    ],
+    "competitive_position": "One of the largest providers of in-home personal care services in the United States. Low-cost alternative to facility-based care. Model designed to reduce ER visits, hospital admissions, and re-admissions through early intervention and care coordination."
+  },
+
+  "risk_factors": {
+    "top_5": [
+      {
+        "risk": "Growth strategy and acquisition integration risk",
+        "summary": "Growth plan depends on effective management of expanding operations and integration of acquisitions. Risks include difficulties assimilating personnel, loss of key employees or consumers, regulatory risks, exposure to unforeseen liabilities, and diversion of management attention."
+      },
+      {
+        "risk": "Government reimbursement and regulatory risk",
+        "summary": "Majority of revenue depends on Medicaid and Medicare reimbursement rates set by federal and state governments. Rate changes, policy shifts, or program modifications could materially reduce revenue. Company operates in a heavily regulated industry with complex compliance requirements."
+      },
+      {
+        "risk": "Labor supply and workforce challenges",
+        "summary": "Business depends on attracting and retaining a large workforce of caregivers in a competitive labor market. Minimum wage increases, labor shortages, and caregiver turnover could increase costs and limit growth capacity."
+      },
+      {
+        "risk": "Customer and payor concentration",
+        "summary": "Significant dependence on managed care organizations for referrals and reimbursement. Loss of key MCO contracts or changes in MCO reimbursement models could materially impact revenue."
+      },
+      {
+        "risk": "Goodwill and intangible asset impairment",
+        "summary": "Substantial goodwill ($997M) and intangibles ($102M) on balance sheet from acquisitions. Adverse changes in business conditions, regulatory environment, or operating performance could trigger impairment charges."
+      }
+    ],
+    "source": "Extracted from Item 1A of 10-K filed 2026-02-24"
+  },
+
+  "missing_data": [
+    "Option tranche detail: DEF 14A required for Treasury Stock Method diluted share count breakdown. Do NOT fabricate option strike prices or tranche sizes.",
+    "Customer concentration percentages: Individual MCO contract revenue percentages not disclosed in quantitative detail in Item 1.",
+    "Segment-level operating income: Only segment revenue is disclosed; segment profitability requires Segment footnote or MD&A detail not yet extracted.",
+    "Geographic revenue by state: States of operation listed but revenue not broken out by individual state.",
+    "FY2022 detailed balance sheet items: XBRL entity facts provide totals but some line-item detail (accrued payroll, workers comp, govt stimulus) not separately available for FY2022.",
+    "Exact interest rate in effect: Credit facility rate is SOFR-based and variable; exact rate at period-end not extracted from 10-K footnote.",
+    "Acquisition detail for FY2025: $31.6M in acquisitions made but specific targets not identified from 10-K extract.",
+    "FY2025 operating cash flow — Net Income line: XBRL entity facts CF did not return NI line for FY2025; verified from filing CF statement directly ($95,910K)."
+  ],
+
+  "cross_checks": {
+    "balance_sheet_balances": {
+      "FY2023A": "1,024,426 = 317,732 + 706,694 ✓",
+      "FY2024A": "1,412,634 = 442,142 + 970,492 ✓",
+      "FY2025A": "1,437,308 = 352,005 + 1,085,303 ✓"
+    },
+    "cash_ties": {
+      "FY2023A": "Beginning 79,961 + Net Change (-15,170) = 64,791 = BS Cash ✓",
+      "FY2024A": "Beginning 64,791 + Net Change 34,120 = 98,911 = BS Cash ✓",
+      "FY2025A": "Beginning 98,911 + Net Change (-17,294) = 81,617 = BS Cash ✓"
+    },
+    "net_income_flows": {
+      "FY2023A": "IS Net Income 62,516 = CF Net Income 62,516 ✓",
+      "FY2024A": "IS Net Income 73,598 = CF Net Income 73,598 ✓",
+      "FY2025A": "IS Net Income 95,910 = CF Net Income 95,910 ✓"
+    },
+    "retained_earnings_rollforward": {
+      "FY2024A": "Beginning RE 302,832 + NI 73,598 = 376,430 = BS RE 376,430 ✓",
+      "FY2025A": "Beginning RE 376,430 + NI 95,910 = 472,340 = BS RE 472,340 ✓"
+    }
+  }
+}

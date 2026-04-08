@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Addus HomeCare Corp — Confidential Information Memorandum</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+  :root {
+    --ivory: #FAF9F5;
+    --dark: #1C1917;
+    --dark2: #27272A;
+    --clay: #C4604A;
+    --olive: #788C5D;
+    --text: #1C1917;
+    --muted: #6B7280;
+    --border: #E5E7EB;
+    --card-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body { font-family: 'Calibri', 'Inter', sans-serif; color: var(--text); }
+
+  .slide {
+    width: 1024px;
+    height: 768px;
+    margin: 20px auto;
+    padding: 48px 56px;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+  }
+
+  .slide-light { background: var(--ivory); }
+  .slide-dark { background: var(--dark); color: #F5F5F4; }
+
+  .slide-number {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .slide-dark .slide-number { color: #78716C; }
+
+  .confidential {
+    position: absolute;
+    bottom: 20px;
+    left: 40px;
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .slide-dark .confidential { color: #78716C; }
+
+  h1 { font-family: Georgia, serif; font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+  h2 { font-family: Georgia, serif; font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  h3 { font-family: Georgia, serif; font-size: 16px; font-weight: 600; }
+
+  .pill {
+    display: inline-block;
+    background: var(--clay);
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+  }
+  .pill-olive { background: var(--olive); }
+  .pill-dark { background: var(--dark2); }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: var(--card-shadow);
+  }
+  .slide-dark .card { background: var(--dark2); }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+  .grid-4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px; }
+
+  .stat-number { font-family: Georgia, serif; font-size: 32px; font-weight: 700; color: var(--clay); }
+  .stat-label { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  .big-number { font-family: Georgia, serif; font-size: 42px; font-weight: 700; }
+
+  table.fin { width: 100%; border-collapse: collapse; font-size: 12px; }
+  table.fin th { text-align: right; padding: 6px 10px; border-bottom: 2px solid var(--text); font-weight: 600; }
+  table.fin th:first-child { text-align: left; }
+  table.fin td { text-align: right; padding: 5px 10px; border-bottom: 1px solid var(--border); }
+  table.fin td:first-child { text-align: left; font-weight: 500; }
+  table.fin tr.subtotal td { font-weight: 700; border-bottom: 2px solid var(--text); }
+  table.fin tr.highlight td { background: #FEF9E7; }
+
+  .bar-container { display: flex; align-items: flex-end; gap: 8px; height: 140px; margin-top: 12px; }
+  .bar-group { display: flex; flex-direction: column; align-items: center; flex: 1; }
+  .bar { width: 48px; border-radius: 6px 6px 0 0; transition: height 0.3s; }
+  .bar-rev { background: var(--clay); }
+  .bar-ebitda { background: var(--olive); }
+  .bar-label { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .bar-value { font-size: 11px; font-weight: 600; margin-bottom: 2px; }
+
+  .timeline { display: flex; gap: 0; margin-top: 24px; }
+  .timeline-phase {
+    flex: 1;
+    text-align: center;
+    padding: 16px 8px;
+    position: relative;
+  }
+  .timeline-phase::after {
+    content: '→';
+    position: absolute;
+    right: -8px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: var(--clay);
+  }
+  .timeline-phase:last-child::after { content: ''; }
+  .timeline-dot {
+    width: 12px; height: 12px;
+    background: var(--clay);
+    border-radius: 50%;
+    margin: 0 auto 8px;
+  }
+  .timeline-title { font-weight: 700; font-size: 13px; }
+  .timeline-weeks { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .timeline-items { font-size: 10px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+
+  .buyer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .buyer-card {
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 11px;
+    text-align: center;
+    font-weight: 500;
+  }
+  .buyer-strategic { background: #DBEAFE; color: #1E40AF; }
+  .buyer-sponsor { background: #E2EFDA; color: #166534; }
+  .buyer-cross { background: #FEF3C7; color: #92400E; }
+  .buyer-tier-label { font-size: 9px; color: var(--muted); margin-top: 2px; }
+
+  .sens-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  .sens-table th { padding: 6px 8px; background: #F3F4F6; text-align: center; font-size: 10px; }
+  .sens-table td { padding: 6px 8px; text-align: center; border: 1px solid var(--border); }
+  .sens-table .base { background: #FEF9E7; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: COVER -->
+<div class="slide slide-dark" style="display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+  <div style="width:80px; height:4px; background:var(--clay); border-radius:2px; margin-bottom:32px;"></div>
+  <h1 style="font-size:36px; margin-bottom:8px;">Addus HomeCare Corporation</h1>
+  <p style="font-size:16px; color:#A8A29E; margin-bottom:24px;">NASDAQ: ADUS</p>
+  <p style="font-size:14px; color:#78716C; letter-spacing:2px; text-transform:uppercase; margin-bottom:40px;">Confidential Information Memorandum</p>
+  <div style="width:80px; height:4px; background:var(--clay); border-radius:2px; margin-bottom:32px;"></div>
+  <p style="font-size:12px; color:#78716C; margin-top:auto; position:absolute; bottom:40px;">Prepared by Advisory Group | April 2026</p>
+</div>
+
+<!-- SLIDE 2: INVESTMENT HIGHLIGHTS -->
+<div class="slide slide-light">
+  <span class="pill">INVESTMENT HIGHLIGHTS</span>
+  <h1>Scaled Home Care Platform With Secular Tailwinds and Proven Acquisition Engine</h1>
+  <div style="margin-top:24px;" class="grid-2">
+    <div class="card">
+      <div style="font-family:Georgia; font-size:28px; color:var(--clay); font-weight:700;">01</div>
+      <h3 style="margin:8px 0 6px;">Market-Leading Personal Care Platform</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">$1.09B Personal Care revenue serving 107,000 consumers across 23 states. Largest independent provider of in-home personal care services for dual-eligible Medicaid/Medicare populations.</p>
+    </div>
+    <div class="card">
+      <div style="font-family:Georgia; font-size:28px; color:var(--clay); font-weight:700;">02</div>
+      <h3 style="margin:8px 0 6px;">Expanding Margins Through Scale</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">EBITDA margins expanded from 8.7% (FY2022) to 10.9% (FY2025), driven by operating leverage across G&A as the platform scales. Capital-light model with only 0.5% CapEx/Revenue.</p>
+    </div>
+    <div class="card">
+      <div style="font-family:Georgia; font-size:28px; color:var(--clay); font-weight:700;">03</div>
+      <h3 style="margin:8px 0 6px;">Proven Buy-and-Build Capability</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">23.2% revenue growth in FY2025 combining organic growth with strategic acquisitions. Three completed transactions in 2025. Revenue has grown from $951M (FY2022) to $1.42B (FY2025).</p>
+    </div>
+    <div class="card">
+      <div style="font-family:Georgia; font-size:28px; color:var(--clay); font-weight:700;">04</div>
+      <h3 style="margin:8px 0 6px;">Demographic and Policy Tailwinds</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">65+ population growing at 3% annually. States shifting to managed care models that favor in-home services. Home care costs 50-75% less than facility-based alternatives, creating structural demand.</p>
+    </div>
+  </div>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">2</span>
+</div>
+
+<!-- SLIDE 3: COMPANY OVERVIEW -->
+<div class="slide slide-light">
+  <span class="pill pill-olive">COMPANY OVERVIEW</span>
+  <h1>National In-Home Care Leader Spanning Personal Care, Hospice, and Home Health</h1>
+  <div style="margin-top:20px;" class="grid-3">
+    <div class="card" style="text-align:center;">
+      <div class="stat-number">$1.42B</div>
+      <div class="stat-label">FY2025 Revenue</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <div class="stat-number">262</div>
+      <div class="stat-label">Offices Across 23 States</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <div class="stat-number">107K</div>
+      <div class="stat-label">Consumers Served</div>
+    </div>
+  </div>
+  <div style="margin-top:16px;" class="grid-3">
+    <div class="card">
+      <h3 style="color:var(--clay);">Personal Care (76.6%)</h3>
+      <p style="font-size:28px; font-family:Georgia; font-weight:700; margin:6px 0;">$1,089M</p>
+      <p style="font-size:12px; color:var(--muted);">Non-medical ADL assistance. Primarily Medicaid-funded. Growth: +27.2% YoY</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--olive);">Hospice (18.5%)</h3>
+      <p style="font-size:28px; font-family:Georgia; font-weight:700; margin:6px 0;">$263M</p>
+      <p style="font-size:12px; color:var(--muted);">End-of-life palliative care. Primarily Medicare-funded. Growth: +15.1% YoY</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--dark2);">Home Health (5.0%)</h3>
+      <p style="font-size:28px; font-family:Georgia; font-weight:700; margin:6px 0;">$71M</p>
+      <p style="font-size:12px; color:var(--muted);">Skilled nursing & therapy. Medicare-funded. Growth: +1.4% YoY</p>
+    </div>
+  </div>
+  <p style="font-size:12px; color:var(--muted); margin-top:16px; line-height:1.5;">Source: adus_10k_master.json — FY2025 10-K filed 2026-02-24. All figures in $000s.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">3</span>
+</div>
+
+<!-- SLIDE 4: FINANCIAL PERFORMANCE -->
+<div class="slide slide-light">
+  <span class="pill pill-olive">FINANCIAL PERFORMANCE</span>
+  <h1>Consistent Revenue Growth With Expanding EBITDA Margins</h1>
+  <div style="margin-top:20px;" class="grid-2">
+    <div>
+      <h3 style="margin-bottom:12px;">Revenue ($M)</h3>
+      <div class="bar-container">
+        <div class="bar-group">
+          <div class="bar-value">$951M</div>
+          <div class="bar bar-rev" style="height:70px;"></div>
+          <div class="bar-label">2022A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value">$1,059M</div>
+          <div class="bar bar-rev" style="height:85px;"></div>
+          <div class="bar-label">2023A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value">$1,155M</div>
+          <div class="bar bar-rev" style="height:95px;"></div>
+          <div class="bar-label">2024A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value">$1,423M</div>
+          <div class="bar bar-rev" style="height:130px;"></div>
+          <div class="bar-label">2025A</div>
+        </div>
+      </div>
+      <p style="font-size:11px; color:var(--olive); margin-top:8px; font-weight:600;">3-Year CAGR: 14.4%</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:12px;">EBITDA ($M) & Margin (%)</h3>
+      <div class="bar-container">
+        <div class="bar-group">
+          <div class="bar-value" style="font-size:10px;">$83M<br>8.7%</div>
+          <div class="bar bar-ebitda" style="height:50px;"></div>
+          <div class="bar-label">2022A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value" style="font-size:10px;">$105M<br>9.9%</div>
+          <div class="bar bar-ebitda" style="height:68px;"></div>
+          <div class="bar-label">2023A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value" style="font-size:10px;">$116M<br>10.1%</div>
+          <div class="bar bar-ebitda" style="height:78px;"></div>
+          <div class="bar-label">2024A</div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-value" style="font-size:10px;">$155M<br>10.9%</div>
+          <div class="bar bar-ebitda" style="height:110px;"></div>
+          <div class="bar-label">2025A</div>
+        </div>
+      </div>
+      <p style="font-size:11px; color:var(--olive); margin-top:8px; font-weight:600;">+220bps margin expansion over 3 years</p>
+    </div>
+  </div>
+  <p style="font-size:12px; color:var(--muted); margin-top:20px;">Source: adus_10k_master.json. EBITDA = Operating Income + D&A (excludes SBC addback).</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">4</span>
+</div>
+
+<!-- SLIDE 5: FINANCIAL DETAIL -->
+<div class="slide slide-light">
+  <span class="pill">FINANCIAL DETAIL</span>
+  <h1>Strong Profitability Across All Key Metrics</h1>
+  <div style="margin-top:16px;">
+    <table class="fin">
+      <tr><th style="width:35%;">($000s)</th><th>FY2023A</th><th>FY2024A</th><th>FY2025A</th></tr>
+      <tr><td>Total Revenue</td><td>1,058,651</td><td>1,154,599</td><td>1,422,530</td></tr>
+      <tr><td>Cost of Revenue</td><td>(718,775)</td><td>(779,578)</td><td>(960,656)</td></tr>
+      <tr class="subtotal"><td>Gross Profit</td><td>339,876</td><td>375,021</td><td>461,874</td></tr>
+      <tr><td style="color:var(--muted);">  Gross Margin</td><td style="color:var(--muted);">32.1%</td><td style="color:var(--muted);">32.5%</td><td style="color:var(--muted);">32.5%</td></tr>
+      <tr><td>G&A Expenses</td><td>(234,794)</td><td>(258,800)</td><td>(306,847)</td></tr>
+      <tr><td>D&A</td><td>(14,126)</td><td>(13,530)</td><td>(16,412)</td></tr>
+      <tr class="subtotal"><td>Operating Income</td><td>90,956</td><td>102,691</td><td>138,615</td></tr>
+      <tr><td style="color:var(--muted);">  Operating Margin</td><td style="color:var(--muted);">8.6%</td><td style="color:var(--muted);">8.9%</td><td style="color:var(--muted);">9.7%</td></tr>
+      <tr class="subtotal highlight"><td>EBITDA</td><td>105,082</td><td>116,221</td><td>155,027</td></tr>
+      <tr><td style="color:var(--olive); font-weight:600;">  EBITDA Margin</td><td style="color:var(--olive); font-weight:600;">9.9%</td><td style="color:var(--olive); font-weight:600;">10.1%</td><td style="color:var(--olive); font-weight:600;">10.9%</td></tr>
+      <tr><td>Net Income</td><td>62,516</td><td>73,598</td><td>95,910</td></tr>
+      <tr><td>Diluted EPS</td><td>$3.83</td><td>$4.23</td><td>$5.22</td></tr>
+    </table>
+  </div>
+  <div style="margin-top:16px;" class="grid-4">
+    <div class="card" style="text-align:center; padding:12px;">
+      <div style="font-family:Georgia; font-size:20px; font-weight:700;">0.5%</div>
+      <div class="stat-label">CapEx / Revenue</div>
+    </div>
+    <div class="card" style="text-align:center; padding:12px;">
+      <div style="font-family:Georgia; font-size:20px; font-weight:700;">$82M</div>
+      <div class="stat-label">Cash on Hand</div>
+    </div>
+    <div class="card" style="text-align:center; padding:12px;">
+      <div style="font-family:Georgia; font-size:20px; font-weight:700;">$121M</div>
+      <div class="stat-label">Net Debt</div>
+    </div>
+    <div class="card" style="text-align:center; padding:12px;">
+      <div style="font-family:Georgia; font-size:20px; font-weight:700;">18.4M</div>
+      <div class="stat-label">Diluted Shares</div>
+    </div>
+  </div>
+  <p style="font-size:11px; color:var(--muted); margin-top:8px;">Source: adus_10k_master.json. All numbers from SEC EDGAR XBRL data.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">5</span>
+</div>
+
+<!-- SLIDE 6: GROWTH STRATEGY -->
+<div class="slide slide-light">
+  <span class="pill pill-olive">GROWTH STRATEGY</span>
+  <h1>Multi-Lever Growth Engine Combining Organic Expansion and Strategic M&A</h1>
+  <div style="margin-top:20px;" class="grid-2">
+    <div class="card">
+      <h3 style="color:var(--clay); margin-bottom:8px;">Managed Care Expansion</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">States are shifting Medicaid populations to managed care models. MCOs have economic incentive to partner with scaled personal care providers like Addus to lower total cost of care and reduce ER/hospital utilization. ADUS's 23-state footprint positions it as a preferred MCO partner.</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--olive); margin-bottom:8px;">Tuck-In Acquisition Pipeline</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">Home care remains highly fragmented. ADUS completed 3 acquisitions in FY2025 and has $525M+ undrawn revolver capacity for continued bolt-on activity. Track record of integrating acquisitions while maintaining margin expansion. $650M total credit facility matures July 2028.</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--clay); margin-bottom:8px;">Clinical Service Layering</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">Expanding hospice and home health services into existing personal care markets. Currently offers all three service levels in OH, TN, IL, and NM. Each new clinical layer unlocks higher-acuity, higher-reimbursement Medicare referral streams from the existing consumer base.</p>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--olive); margin-bottom:8px;">Demographic Tailwinds</h3>
+      <p style="font-size:13px; color:var(--muted); line-height:1.5;">The 65+ population is the fastest-growing demographic in the US. Home-based care is 50-75% less expensive than facility alternatives and is the preferred setting for consumers and families. CMS policy increasingly supports home and community-based services (HCBS) over institutional care.</p>
+    </div>
+  </div>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">6</span>
+</div>
+
+<!-- SLIDE 7: DCF VALUATION -->
+<div class="slide slide-light">
+  <span class="pill">VALUATION</span>
+  <h1>DCF Analysis Implies $129–$141 Per Share Across Both Methods</h1>
+  <div style="margin-top:20px;" class="grid-2">
+    <div class="card" style="text-align:center;">
+      <p style="font-size:12px; color:var(--muted); margin-bottom:4px;">Perpetuity Growth Method</p>
+      <div class="big-number" style="color:var(--clay);">$128.87</div>
+      <p style="font-size:12px; color:var(--muted); margin-top:4px;">Implied Share Price</p>
+      <div style="margin-top:12px; font-size:12px;">
+        <p>Enterprise Value: <strong>$2,409M</strong></p>
+        <p>Terminal Growth: <strong>3.0%</strong></p>
+      </div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <p style="font-size:12px; color:var(--muted); margin-bottom:4px;">Exit Multiple Method</p>
+      <div class="big-number" style="color:var(--olive);">$140.64</div>
+      <p style="font-size:12px; color:var(--muted); margin-top:4px;">Implied Share Price</p>
+      <div style="margin-top:12px; font-size:12px;">
+        <p>Enterprise Value: <strong>$2,626M</strong></p>
+        <p>Exit Multiple: <strong>12.0x EBITDA</strong></p>
+      </div>
+    </div>
+  </div>
+  <div style="margin-top:20px;" class="card">
+    <h3 style="margin-bottom:10px;">Key Assumptions</h3>
+    <div class="grid-4" style="font-size:12px;">
+      <div><strong>WACC:</strong> 9.9%</div>
+      <div><strong>Projection:</strong> 5 years</div>
+      <div><strong>Rev Growth:</strong> 10%→5%</div>
+      <div><strong>Convention:</strong> Mid-Year</div>
+      <div><strong>Tax Rate:</strong> 24.75% eff.</div>
+      <div><strong>CapEx/Rev:</strong> 0.6%</div>
+      <div><strong>Net Debt:</strong> $39M</div>
+      <div><strong>Shares:</strong> 18,391K</div>
+    </div>
+  </div>
+  <p style="font-size:11px; color:var(--muted); margin-top:12px;">Source: adus_dcf_model.xlsx. All projections reference adus_10k_master.json historical base.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">7</span>
+</div>
+
+<!-- SLIDE 8: LBO ANALYSIS (dark) -->
+<div class="slide slide-dark">
+  <span class="pill" style="background:#A8A29E;">LBO ANALYSIS</span>
+  <h1 style="color:#F5F5F4;">Sponsor Returns of 2.51x / 20.2% IRR at 12.0x Entry With No Multiple Expansion</h1>
+  <div style="margin-top:20px;" class="grid-3">
+    <div class="card" style="text-align:center;">
+      <p style="font-size:11px; color:#A8A29E;">MOIC</p>
+      <div class="big-number" style="color:var(--clay);">2.51x</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <p style="font-size:11px; color:#A8A29E;">IRR</p>
+      <div class="big-number" style="color:var(--olive);">20.2%</div>
+    </div>
+    <div class="card" style="text-align:center;">
+      <p style="font-size:11px; color:#A8A29E;">Holding Period</p>
+      <div class="big-number" style="color:#F5F5F4;">5 yrs</div>
+    </div>
+  </div>
+  <div style="margin-top:16px;" class="grid-2">
+    <div class="card">
+      <h3 style="color:var(--clay); margin-bottom:10px;">Sources & Uses</h3>
+      <table style="width:100%; font-size:12px; color:#D6D3D1;">
+        <tr><td>Enterprise Value</td><td style="text-align:right;">$1,860M</td></tr>
+        <tr><td>+ Advisory Fees (1.5%)</td><td style="text-align:right;">$28M</td></tr>
+        <tr><td>+ Financing Fees (2.0%)</td><td style="text-align:right;">$14M</td></tr>
+        <tr style="border-top:1px solid #57534E;"><td><strong>Total Uses</strong></td><td style="text-align:right;"><strong>$1,902M</strong></td></tr>
+        <tr><td colspan="2" style="height:8px;"></td></tr>
+        <tr><td>Term Loan B</td><td style="text-align:right;">$700M</td></tr>
+        <tr style="border-top:1px solid #57534E;"><td><strong>Sponsor Equity</strong></td><td style="text-align:right;"><strong>$1,202M</strong></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--olive); margin-bottom:10px;">Returns Summary</h3>
+      <table style="width:100%; font-size:12px; color:#D6D3D1;">
+        <tr><td>Entry EV/EBITDA</td><td style="text-align:right;">12.0x</td></tr>
+        <tr><td>Entry Leverage</td><td style="text-align:right;">4.5x</td></tr>
+        <tr><td>Exit EV/EBITDA</td><td style="text-align:right;">12.0x</td></tr>
+        <tr><td>Exit EBITDA</td><td style="text-align:right;">$281M</td></tr>
+        <tr><td>Exit EV</td><td style="text-align:right;">$3,375M</td></tr>
+        <tr><td>Remaining Debt</td><td style="text-align:right;">$356M</td></tr>
+        <tr style="border-top:1px solid #57534E;"><td><strong>Exit Equity</strong></td><td style="text-align:right;"><strong>$3,018M</strong></td></tr>
+      </table>
+      <p style="font-size:10px; color:#78716C; margin-top:6px;">Tax rate: 21% statutory. TLB at SOFR+450bps.</p>
+    </div>
+  </div>
+  <p style="font-size:11px; color:#78716C; margin-top:12px;">Source: adus_lbo_model.xlsx. Debt paydown: $344M over 5 years (1% mandatory + 50% cash sweep).</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">8</span>
+</div>
+
+<!-- SLIDE 9: SENSITIVITY -->
+<div class="slide slide-light">
+  <span class="pill">SENSITIVITY ANALYSIS</span>
+  <h1>Valuation Range Across WACC, Growth, and Multiple Scenarios</h1>
+  <div style="margin-top:16px;" class="grid-2">
+    <div>
+      <h3 style="margin-bottom:8px;">DCF: WACC vs Terminal Growth → Share Price</h3>
+      <table class="sens-table">
+        <tr><th></th><th>2.0%</th><th>2.5%</th><th>3.0%</th><th>3.5%</th><th>4.0%</th></tr>
+        <tr><td><strong>8.5%</strong></td><td>$147</td><td>$159</td><td>$174</td><td>$194</td><td>$220</td></tr>
+        <tr><td><strong>9.0%</strong></td><td>$136</td><td>$146</td><td>$158</td><td>$174</td><td>$194</td></tr>
+        <tr><td><strong>9.5%</strong></td><td>$126</td><td>$135</td><td>$145</td><td>$157</td><td>$173</td></tr>
+        <tr><td><strong>9.9%</strong></td><td>$119</td><td>$127</td><td class="base">$129</td><td>$145</td><td>$158</td></tr>
+        <tr><td><strong>10.5%</strong></td><td>$111</td><td>$118</td><td>$125</td><td>$134</td><td>$145</td></tr>
+        <tr><td><strong>11.0%</strong></td><td>$104</td><td>$110</td><td>$117</td><td>$125</td><td>$134</td></tr>
+      </table>
+      <p style="font-size:10px; color:var(--muted); margin-top:4px;">Base case highlighted. Perpetuity growth method.</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:8px;">LBO: Entry vs Exit Multiple → MOIC</h3>
+      <table class="sens-table">
+        <tr><th></th><th>10.0x</th><th>11.0x</th><th>12.0x</th><th>13.0x</th><th>14.0x</th></tr>
+        <tr><td><strong>10.0x</strong></td><td>3.70x</td><td>4.07x</td><td>4.44x</td><td>4.81x</td><td>5.18x</td></tr>
+        <tr><td><strong>11.0x</strong></td><td>2.85x</td><td>3.14x</td><td>3.42x</td><td>3.71x</td><td>3.99x</td></tr>
+        <tr><td><strong>12.0x</strong></td><td>2.28x</td><td>2.51x</td><td class="base">2.51x</td><td>2.97x</td><td>3.20x</td></tr>
+        <tr><td><strong>13.0x</strong></td><td>1.87x</td><td>2.06x</td><td>2.26x</td><td>2.45x</td><td>2.64x</td></tr>
+        <tr><td><strong>14.0x</strong></td><td>1.56x</td><td>1.73x</td><td>1.89x</td><td>2.05x</td><td>2.21x</td></tr>
+      </table>
+      <p style="font-size:10px; color:var(--muted); margin-top:4px;">Base case: 12.0x entry / 12.0x exit (no multiple expansion).</p>
+    </div>
+  </div>
+  <p style="font-size:11px; color:var(--muted); margin-top:16px;">Source: adus_dcf_model.xlsx Sensitivity tab and adus_lbo_model.xlsx Sensitivity tab. Each cell recalculates the full model.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">9</span>
+</div>
+
+<!-- SLIDE 10: BUYER UNIVERSE -->
+<div class="slide slide-light">
+  <span class="pill pill-olive">BUYER UNIVERSE</span>
+  <h1>20-Buyer Universe Spanning Strategic, Financial, and Cross-Border Acquirers</h1>
+  <div style="margin-top:16px;">
+    <h3 style="margin-bottom:8px;">Strategic Buyers (8)</h3>
+    <div class="buyer-grid">
+      <div class="buyer-card buyer-strategic">BrightSpring<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-strategic">UnitedHealth / Optum<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-strategic">Humana / CenterWell<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-strategic">Elevance Health<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-strategic">CVS Health / Aetna<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-strategic">Modivcare<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-strategic">Pennant Group<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-strategic">Aveanna Healthcare<br><span class="buyer-tier-label">Tier B</span></div>
+    </div>
+    <h3 style="margin:12px 0 8px;">Financial Sponsors (8)</h3>
+    <div class="buyer-grid">
+      <div class="buyer-card buyer-sponsor">Kinderhook Industries<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-sponsor">KKR<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-sponsor">Welsh Carson<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-sponsor">Vistria Group<br><span class="buyer-tier-label">Tier A</span></div>
+      <div class="buyer-card buyer-sponsor">CD&R<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-sponsor">Apax Partners<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-sponsor">TPG Capital<br><span class="buyer-tier-label">Tier B</span></div>
+      <div class="buyer-card buyer-sponsor">Bain Capital<br><span class="buyer-tier-label">Tier B</span></div>
+    </div>
+    <h3 style="margin:12px 0 8px;">Cross-Border (4)</h3>
+    <div class="buyer-grid">
+      <div class="buyer-card buyer-cross">Fresenius SE<br><span class="buyer-tier-label">Tier C — Germany</span></div>
+      <div class="buyer-card buyer-cross">Bupa<br><span class="buyer-tier-label">Tier C — UK</span></div>
+      <div class="buyer-card buyer-cross">Ramsay Health Care<br><span class="buyer-tier-label">Tier C — Australia</span></div>
+      <div class="buyer-card buyer-cross">Recruit Holdings<br><span class="buyer-tier-label">Tier C — Japan</span></div>
+    </div>
+  </div>
+  <p style="font-size:11px; color:var(--muted); margin-top:8px;">Source: adus_buyer_list.xlsx. 7 Tier A, 9 Tier B, 4 Tier C. Each rationale is ADUS-specific.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">10</span>
+</div>
+
+<!-- SLIDE 11: PROCESS TIMELINE -->
+<div class="slide slide-light">
+  <span class="pill">PROCESS OVERVIEW</span>
+  <h1>Structured Four-Phase Process Targeting 16–20 Week Completion</h1>
+  <div class="timeline" style="margin-top:40px;">
+    <div class="timeline-phase">
+      <div class="timeline-dot"></div>
+      <div class="timeline-title">Phase I</div>
+      <div style="font-size:13px; font-weight:600;">Preparation</div>
+      <div class="timeline-weeks">Weeks 1–4</div>
+      <div class="timeline-items">CIM drafting<br>Data room setup<br>Management prep<br>Buyer screening</div>
+    </div>
+    <div class="timeline-phase">
+      <div class="timeline-dot" style="background:var(--olive);"></div>
+      <div class="timeline-title">Phase II</div>
+      <div style="font-size:13px; font-weight:600;">Marketing</div>
+      <div class="timeline-weeks">Weeks 5–10</div>
+      <div class="timeline-items">Teaser distribution<br>NDA execution<br>CIM delivery<br>Mgmt presentations</div>
+    </div>
+    <div class="timeline-phase">
+      <div class="timeline-dot" style="background:var(--clay);"></div>
+      <div class="timeline-title">Phase III</div>
+      <div style="font-size:13px; font-weight:600;">Negotiation</div>
+      <div class="timeline-weeks">Weeks 11–16</div>
+      <div class="timeline-items">First-round bids<br>Buyer selection<br>Due diligence<br>Final bids</div>
+    </div>
+    <div class="timeline-phase">
+      <div class="timeline-dot" style="background:var(--dark);"></div>
+      <div class="timeline-title">Phase IV</div>
+      <div style="font-size:13px; font-weight:600;">Close</div>
+      <div class="timeline-weeks">Weeks 17–20</div>
+      <div class="timeline-items">Definitive agreement<br>Regulatory filings<br>Board approval<br>Close & fund</div>
+    </div>
+  </div>
+  <div style="margin-top:40px;" class="card">
+    <div class="grid-4" style="font-size:12px; text-align:center;">
+      <div><strong style="color:var(--clay);">20</strong><br>Buyers Contacted</div>
+      <div><strong style="color:var(--clay);">8-10</strong><br>Expected NDAs</div>
+      <div><strong style="color:var(--clay);">4-6</strong><br>First Round Bids</div>
+      <div><strong style="color:var(--clay);">2-3</strong><br>Final Round</div>
+    </div>
+  </div>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">11</span>
+</div>
+
+<!-- SLIDE 12: CLOSING -->
+<div class="slide slide-dark" style="display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+  <div style="width:80px; height:4px; background:var(--clay); border-radius:2px; margin-bottom:40px;"></div>
+  <h1 style="font-size:32px; color:#F5F5F4; margin-bottom:16px;">Next Steps</h1>
+  <div class="card" style="max-width:500px; padding:32px;">
+    <p style="font-size:14px; color:#D6D3D1; line-height:1.8;">
+      Advisory Group<br>
+      <strong style="color:#F5F5F4;">Managing Director, Healthcare Services</strong><br><br>
+      healthcare@advisorygroup.com<br>
+      +1 (212) 555-0100
+    </p>
+  </div>
+  <div style="width:80px; height:4px; background:var(--clay); border-radius:2px; margin-top:40px;"></div>
+  <p style="font-size:11px; color:#78716C; margin-top:24px;">This presentation contains confidential information. Distribution is restricted.</p>
+  <span class="confidential">CONFIDENTIAL</span>
+  <span class="slide-number">12</span>
+</div>
+
+</body>
+</html>

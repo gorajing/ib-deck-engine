@@ -17,8 +17,6 @@ Template catalog:
  10. render_sensitivity         — WACC × TGR grid
  11. render_sources_uses        — LBO capital structure
  12. render_trading_comps       — Peer multiples table
- 13. render_key_terms           — Moelis pill labels + bullets
- 14. render_closing             — Dark closing slide
 
 All templates share:
 - Consistent chrome (logo, confidential, slide number, Investment Banking badge)

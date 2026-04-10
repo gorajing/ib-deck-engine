@@ -6,7 +6,7 @@
 
 ## What's in here
 
-- **`ib_deck_engine/`** — The template library (14 IB slide types, JSON spec → PPTX rendering)
+- **`ib_deck_engine/`** — The template library (12 IB slide types, JSON spec → PPTX rendering)
 - **`case_study/`** — Complete worked example: Addus HomeCare Corp (ADUS) sell-side mandate
 - **`scripts/`** — Build scripts that generate the case study artifacts from SEC EDGAR data
 - **`docs/`** — Architecture proposal, plugin comparison, slide catalog
@@ -25,6 +25,8 @@ Specific failures I hit repeatedly:
 
 The fix isn't better prompting — it's separation of concerns. This library is option #2 from the [architecture proposal](docs/slide_architecture_proposal.md): a curated template library where the LLM picks a template and fills a JSON spec, and the engine handles every pixel.
 
+For the Claude Code plugin packaging, the renderer-vs-prompt-guided comparison artifact, and the canonical schema / audit proposal built around this library, see [`gorajing/ib-deck-plugin`](https://github.com/gorajing/ib-deck-plugin).
+
 ## Quick start
 
 ```bash
@@ -39,7 +41,7 @@ python3 -m ib_deck_engine.demo_full_deck
 # The deck will be saved to case_study/adus_full_deck.pptx
 ```
 
-## The 14 templates
+## The 12 templates
 
 | # | Template | Purpose |
 |---|----------|---------|
@@ -55,8 +57,6 @@ python3 -m ib_deck_engine.demo_full_deck
 | 10 | `render_sensitivity` | WACC × Terminal Growth grid with base case highlight |
 | 11 | `render_sources_uses` | LBO capital structure (two-column) |
 | 12 | `render_trading_comps` | Peer multiples table with target highlighted |
-| 13 | `render_key_terms` | Moelis-style pill labels + bullet content |
-| 14 | `render_closing` | Dark contact slide |
 
 See [`ib_deck_engine/SLIDE_CATALOG.md`](ib_deck_engine/SLIDE_CATALOG.md) for the full pattern catalog (15+ layouts referenced from real bank decks).
 
